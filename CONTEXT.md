@@ -56,4 +56,20 @@ A revisioned Page-structure record that links a Page to a map asset or map Page,
 
 ### Alias
 
-A mutable navigation record for a Page. Global aliases are preferred by default; an administrator may choose a Datapack-scoped route instead. Conflict-resolution workflow is a separate decision.
+A mutable navigation record for an Entry. Local Wiki Entries use unprefixed paths. An installed Entry’s URL combines its Installation Prefix and relative path, such as `/LOTR/locations/rivendell`. An alias change leaves the Entry’s identity intact.
+
+### Installation Prefix
+
+The unique first path segment reserved for one Datapack Installation. The author supplies a preferred prefix. An Administrator resolves conflicts during installation. The accepted prefix stays fixed for that installation.
+
+### Relative Path
+
+The part of an installed Entry’s route after its Installation Prefix, such as `locations/rivendell`. Different installations can share a relative path. An unprefixed lookup uses this path when no local route takes precedence.
+
+### Disambiguation Notice
+
+An automatic, reciprocal “See also” list of other eligible Entries with the same title, within or across Datapacks. It helps readers distinguish namesakes without implying an authored relationship. Campaign and relative path distinguish the alternatives.
+
+### Alias Redirect
+
+A removable route from an Entry’s former alias to its current URL. Following it requires the same access as visiting the destination directly.
